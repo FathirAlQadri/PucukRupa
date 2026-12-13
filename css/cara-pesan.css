@@ -1,0 +1,67 @@
+.center-cta {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(220px, 260px));
+    justify-content: center;
+    gap: 18px;
+}
+
+.center-cta .btn {
+    justify-content: center;
+    padding: 15px 22px;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--white);
+    border: none;
+    transition: all 0.25s ease;
+}
+
+.center-cta .btn i {
+    font-size: 20px;
+}
+
+/* Warna Khas Instagram */
+.btn-ig {
+    background: linear-gradient(45deg, #F58529 0%, #DD2A7B 50%, #8134AF 100%);
+    box-shadow: 0 6px 18px rgba(221, 42, 123, 0.25);
+}
+
+.btn-ig:hover {
+    filter: brightness(1.06);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(221, 42, 123, 0.35);
+}
+
+/* Warna Khas Facebook */
+.btn-fb {
+    background-color: #1877F2;
+    box-shadow: 0 6px 18px rgba(24, 119, 242, 0.25);
+}
+
+.btn-fb:hover {
+    background-color: #1464CC;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(24, 119, 242, 0.35);
+}
+
+/* Warna Khas Shopee */
+.btn-shopee {
+    background-color: #EE4D2D;
+    box-shadow: 0 6px 18px rgba(238, 77, 45, 0.25);
+}
+
+.btn-shopee:hover {
+    background-color: #D73E1F;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(238, 77, 45, 0.35);
+}
+
+@media (max-width: 860px) {
+    .center-cta {
+        grid-template-columns: 1fr;
+        max-width: 340px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
